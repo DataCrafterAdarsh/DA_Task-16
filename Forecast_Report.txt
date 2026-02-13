@@ -1,0 +1,44 @@
+Forecast Report – Time Series Sales Prediction
+
+Dataset Used: stores_sales_forecasting.csv
+Target Variable: Sales
+Aggregation Level: Monthly
+
+Objective
+The objective of this task was to analyze historical sales data and forecast future sales using time series techniques.
+
+Data Preparation
+
+Converted "Order Date" column into datetime format.
+
+Aggregated total sales on a monthly basis using groupby.
+
+Plotted sales trend to observe overall movement.
+
+Trend Analysis
+The sales data shows a clear trend over time.
+Fluctuations are observed across months, indicating possible seasonality or demand variation.
+
+Seasonality Check
+A rolling mean (3-month window) was applied to smooth short-term fluctuations.
+This helped identify underlying trend patterns and reduce noise.
+
+Model Used
+Exponential Smoothing (Additive Trend) model was used for forecasting.
+The model was trained on 80% of historical data and tested on the remaining 20%.
+
+Model Evaluation
+MAE (Mean Absolute Error): [Write your value here]
+MAPE (Mean Absolute Percentage Error): [Write your value here] %
+
+MAE measures average absolute error in units of sales.
+MAPE measures percentage error, making it easier to interpret accuracy.
+
+Forecast Results
+The model predicted future sales based on historical trend patterns.
+Forecast indicates that sales are expected to [increase/decrease/remain stable] in the upcoming periods depending on trend direction observed.
+
+Conclusion
+Time series forecasting provides useful insights for business planning and inventory management.
+Exponential Smoothing performed reasonably well for this dataset.
+Forecast accuracy can be improved further by incorporating seasonality or advanced models like ARIMA.
